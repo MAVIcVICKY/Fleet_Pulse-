@@ -1,7 +1,8 @@
 import { motion } from "framer-motion";
 import { Play, ArrowRight, Shield, Globe, Zap } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import heroBg from "@/assets/hero-bg.png";
+
+const heroBg = "/fleet-bg-6.png";
 
 const stats = [
   { value: "500+", label: "Companies Trust Us" },
@@ -13,7 +14,7 @@ export function HeroSection() {
   return (
     <section className="relative min-h-screen overflow-hidden">
       {/* Background Image */}
-      <div 
+      <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{ backgroundImage: `url(${heroBg})` }}
       />
@@ -98,7 +99,7 @@ export function HeroSection() {
                   </div>
                   <span className="text-muted-foreground text-sm">Fleet Dashboard</span>
                 </div>
-                
+
                 {/* Map Placeholder */}
                 <div className="bg-muted rounded-xl h-48 mb-4 relative overflow-hidden">
                   <div className="absolute inset-0 bg-gradient-to-br from-secondary/20 to-primary/20" />
